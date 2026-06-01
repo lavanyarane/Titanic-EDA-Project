@@ -1,10 +1,10 @@
-# 🚢 Titanic — Exploratory Data Analysis (EDA) Project
+# Titanic — Exploratory Data Analysis (EDA) Project
 
 > AI-ML Internship Minor Project | By **Lavanya Rane**
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project performs a comprehensive **Exploratory Data Analysis (EDA)** on the Titanic dataset.
 The goal is to uncover hidden patterns, clean messy data, evaluate variable relationships,
@@ -12,7 +12,7 @@ and prepare the data for potential machine learning modeling — taking on the r
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 | Detail | Info |
 |--------|------|
@@ -24,7 +24,7 @@ and prepare the data for potential machine learning modeling — taking on the r
 
 ---
 
-## 📁 Files in this Repository
+##  Files in this Repository
 
 | File | Description |
 |------|-------------|
@@ -34,7 +34,7 @@ and prepare the data for potential machine learning modeling — taking on the r
 
 ---
 
-## 🔍 Project Phases
+##  Project Phases
 
 ### Phase 1 — Dataset Selection & Problem Definition
 - Loaded Titanic dataset with 891 rows and 12 columns
@@ -64,7 +64,7 @@ and prepare the data for potential machine learning modeling — taking on the r
 
 ---
 
-## 📊 Key Insights
+##  Key Insights
 
 - 🔵 **Gender** was the strongest survival predictor — females survived at 74% vs males at 19%
 - 🔴 **Passenger Class** directly determined lifeboat access — 1st class had 63% survival vs 24% for 3rd class
@@ -72,7 +72,7 @@ and prepare the data for potential machine learning modeling — taking on the r
 
 ---
 
-## 🛠️ Tools & Libraries Used
+## Tools & Libraries Used
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-2.0-green)
@@ -83,7 +83,7 @@ and prepare the data for potential machine learning modeling — taking on the r
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 1. Clone this repository:
 ```bash
@@ -102,7 +102,7 @@ jupyter notebook LavanyaRane_Project.ipynb
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Lavanya Rane**
 AI-ML Internship Project
